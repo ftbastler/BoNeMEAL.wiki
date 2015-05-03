@@ -7,5 +7,9 @@ Upload everything to your webserver. If you can, try to setup your server so the
 
 If you run the application in a subdirectory you might also have to customize the `/public/.htaccess` file.
 
-## 3. Setup
 Open `<your server>/install` (or `<your server>/public/install`) in your browser to begin with the setup process.
+After that you will be redirected to the home page.
+
+## 3. Setup
+Login with the superuser account you have just created and go to `Configuration > Servers > Add Server`.
+Fill out the form and make sure the web app can access the MySQL database you have set.
