@@ -8,4 +8,4 @@ Upload everything to your webserver. If you can, try to setup your server so the
 If you run the application in a subdirectory you might also have to customize the `/public/.htaccess` file.
 
 ## 3. Setup
-Open `<your server>/install` in your browser to begin with the setup process.
+Open `<your server>/install` (or `<your server>/public/install`) in your browser to begin with the setup process.
