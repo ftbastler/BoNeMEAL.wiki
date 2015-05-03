@@ -1,5 +1,3 @@
-# Installation and Setup
-
 ## 1. Download
 You can download BoNeMEAL here: [https://github.com/ftbastler/BoNeMEAL/releases](https://github.com/ftbastler/BoNeMEAL/releases)
 
