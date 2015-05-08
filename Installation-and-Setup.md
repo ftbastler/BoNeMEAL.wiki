@@ -1,3 +1,5 @@
+BoNeMEAL is a little bit more advanced than other web interfaces for the Ban-Managament plugin. We're implying you know a little bit about web servers and PCs...
+
 ## Pre-Installation
 BoNeMEAL is built upon Laravel for great performance and reliability. The Laravel framework has a few [server requirements](http://laravel.com/docs/5.0#server-requirements):
 
@@ -19,7 +21,7 @@ Unzip the archive to the prepared directory on your webserver.
 
 **Be sure that *nobody* can access the `/application` directory or any subfolder/files of that application directory. Otherwise the web app will be easily hackable.**
 
-If you run the application in a subdirectory you might also have to customize the `.htaccess` file and set the `RewriteBase` accordingly before you can continue.
+Check the `.htaccess` file and set the `RewriteBase` accordingly before you continue.
 
 After you are done, navigate to `/install` to start the install wizard and follow the instructions.
 
