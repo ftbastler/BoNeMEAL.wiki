@@ -18,7 +18,7 @@ You can download BoNeMEAL here: [https://github.com/ftbastler/BoNeMEAL/releases]
 Unzip the archive to the prepared directory on your webserver.
 **Be sure that *nobody* can access the `/application` directory or any subfolder or files of that directory. Otherwise your application is easily hackable.**
 
-If you run the application in a subdirectory you might also have to customize the `/public/.htaccess` file and set the `RewriteBase` accordingly.
+If you run the application in a subdirectory you might also have to customize the `.htaccess` file and set the `RewriteBase` accordingly before you can continue.
 
 Navigate to `/install` to start the wizard and follow the instructions.
 
