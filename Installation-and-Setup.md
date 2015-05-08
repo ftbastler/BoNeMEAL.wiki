@@ -21,7 +21,7 @@ Unzip the archive to the prepared directory on your webserver.
 
 **Be sure that *nobody* can access the `/application` directory or any subfolder/files of that application directory. Otherwise the web app will be easily hackable.**
 
-Check the `.htaccess` file and set the `RewriteBase` accordingly before you continue.
+Check the `.htaccess` file and set the `RewriteBase` accordingly before you continue. By default we assume you installed BoNeMEAL to `/BoNeMEAL`, so if that's the case you should be all set.
 
 After you are done, navigate to `/install` to start the install wizard and follow the instructions.
 
