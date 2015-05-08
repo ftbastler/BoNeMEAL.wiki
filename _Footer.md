@@ -1,1 +1,1 @@
-(C) BoNeMEAL
+BoNeMEAL - The ban management web application.
