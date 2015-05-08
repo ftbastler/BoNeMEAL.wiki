@@ -1,3 +1,13 @@
+## Pre-Installation
+BoNeMEAL is built upon Laravel for great performance and reliability. The Laravel framework has a few [server requirements](http://laravel.com/docs/5.0#server-requirements):
+
+* PHP >= 5.4
+* Mcrypt PHP Extension
+* OpenSSL PHP Extension
+* Mbstring PHP Extension
+* Tokenizer PHP Extension
+* PHP JSON extension
+
 ## 1. Download
 You can download BoNeMEAL here: [https://github.com/ftbastler/BoNeMEAL/releases](https://github.com/ftbastler/BoNeMEAL/releases)
 
