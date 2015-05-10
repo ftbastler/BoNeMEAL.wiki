@@ -7,4 +7,4 @@ Search your log directory at `application/storage/logs` for a file named after t
 
 ## Create a new issue
 
-[Submit the issue](https://github.com/ftbastler/BoNeMEAL/issues/new) including all error messages, logs and additional information.
+[Submit the issue](https://github.com/ftbastler/BoNeMEAL/issues/new) including all error messages, logs and additional information. Make sure to describe what you were expecting and what you got instead.
