@@ -1,4 +1,4 @@
-Found a bug or a problem? Sorry! However, we try to fix all bugs as quick as possible. Here is how to make that easier for us.
+Found a bug or a problem? We are sorry. However, we try to fix all bugs as quick as possible. Here is how to make that easier for us.
 
 ## Gather error messages and logs
 
