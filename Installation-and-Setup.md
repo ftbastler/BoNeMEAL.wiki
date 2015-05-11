@@ -23,7 +23,7 @@ Unzip the archive to the prepared directory on your webserver.
 
 By default there is an `.htaccess` file placed in the `/application` folder to prevent access to it (on Apache webservers). Be sure that this works on your server. If you use any other webserver software, you have to secure the directory yourself.
 
-Check the `.htaccess` file and set the `RewriteBase` accordingly before you continue. By default we assume you installed BoNeMEAL in a way so it's accessible by navigating to `<host>/BoNeMEAL` (e.g. `http://cool-server.com/BoNeMEAL`). If that is the case you should be all set.
+Check the `.htaccess` file and set the `RewriteBase` accordingly before you continue. By default we assume you installed BoNeMEAL in a way so it's accessible by navigating to `<host>/BoNeMEAL` (e.g. `http://cool-server.com/BoNeMEAL`). If that is the case you should be ready to continue.
 
 After you are done, navigate to `<base url>/install` (e.g. `http://cool-server.com/BoNeMEAL/install`) to start the install wizard and follow the instructions.
 
