@@ -1,6 +1,8 @@
 BoNeMEAL is a little bit more advanced than other web interfaces for the Ban-Managament plugin. We're implying you know a little bit more about web servers and PCs in general...
 
 ## Pre-Installation
+First of all, be sure you run the latest version of Ban-Management on your Minecraft server (BoNeMEAL requires the latest database structure).
+
 BoNeMEAL is built upon Laravel for great performance and reliability. The Laravel framework has a few [server requirements](http://laravel.com/docs/5.0#server-requirements):
 
 * PHP >= 5.4
