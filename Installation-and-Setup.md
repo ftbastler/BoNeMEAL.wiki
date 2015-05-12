@@ -18,6 +18,10 @@ Please make sure that the directory / sub-directory in which you are installing 
 ## 1. Download
 You can download BoNeMEAL for free here at [GitHub](https://github.com/ftbastler/BoNeMEAL/releases).
 
+##### Developing and testing
+
+Alternatively you can download BoNeMEAL including all the latest changes [here](https://github.com/ftbastler/BoNeMEAL) by clicking on the "Download ZIP" button at the right sidebar. These version are not tested and are primarily intended for users to check if the issue they reported has been fixed successfully.
+
 ## 2. Installation
 #### Unzip
 Unzip the archive to the prepared directory on your webserver.
