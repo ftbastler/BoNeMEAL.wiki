@@ -5,7 +5,7 @@ Found a bug or a problem? We are sorry. However, we try to fix all bugs as quick
 Search your log directory at `application/storage/logs` for a file named after the current date (such as `laravel-2015-05-03.log`). Open it and check if there are any error messages. If there are - include them with your issue. You should replace private information with something like `xxx`...
 
 ## Search for the issue
-Check if the issue already exists. If it does not, go on to the next step. If it does and it is still open, just add a comment including the error message and logs you just gathered, together with any additional information.
+Check if the issue already exists. If it does not, go on to the next step. If it does and it is still open, just add a comment including the error messages and logs you just gathered, together with any additional information.
 
 ## Create a new issue
 
