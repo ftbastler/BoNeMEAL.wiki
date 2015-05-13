@@ -10,4 +10,4 @@ Check if the issue already exists. If it does, just add a comment including the 
 If you are really cool you can also google a bit about the error message. If it is a PHP or server related issue most of the time there are already some hints or solutions on the internet.
 
 ## Create a new issue
-If a similar issue does not exist, [submit a new issue](https://github.com/ftbastler/BoNeMEAL/issues/new) including all error messages, logs and additional information. Make sure to describe what you were expecting and what you got instead. And please, at least try to write correct English.
+If a similar issue does not exist, [submit a new issue](https://github.com/ftbastler/BoNeMEAL/issues/new) including all error messages, logs and additional information. Make sure to describe what you were expecting and what you got instead. And please, at least try to write correct/understandable English.
