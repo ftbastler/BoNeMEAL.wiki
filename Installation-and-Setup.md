@@ -16,7 +16,7 @@ If your webserver is running Apache then `mod_rewrite` should be installed.
 Please make sure that the directory / sub-directory in which you are installing the application is empty.
 
 ## 1. Download
-You can download BoNeMEAL for free here at [GitHub](https://github.com/ftbastler/BoNeMEAL/releases).
+You can download the stable releases of BoNeMEAL for free here at [GitHub](https://github.com/ftbastler/BoNeMEAL/releases).
 
 ##### Developing and testing
 
