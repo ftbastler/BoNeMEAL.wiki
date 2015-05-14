@@ -1,4 +1,4 @@
-BoNeMEAL uses the MAJOR.MINOR.PATCH versioning system. This site describes how to update between "minor" and "patch" versions.
+BoNeMEAL uses the `MAJOR.MINOR.PATCH` versioning system. This site describes how to update between "minor" and "patch" versions.
 
 # Manually
 ## 1. Copy your application data
