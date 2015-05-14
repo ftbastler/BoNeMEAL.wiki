@@ -6,6 +6,7 @@ Copy the `/application/storage/database.sqlite`, the `/application/.env` and the
 
 ## 2. Update
 Upload the new version of BoNeMEAL to your web server. Then copy the said files back to the application.
+Remember to change the `.htaccess` file if you need to.
 
 # Using Git
 Simply do a `git pull` and you are done.
