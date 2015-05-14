@@ -1,3 +1,5 @@
+BoNeMEAL uses the MAJOR.MINOR.PATCH versioning system. This site describes how to update between "minor" and "patch" versions.
+
 # Manually
 ## 1. Copy your application data
 Copy the `/application/storage/database.sqlite`, the `/application/.env` and the `/application/installed.lock` to a save location. If you really want to you could also just backup all your files... 
