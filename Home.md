@@ -1,3 +1,5 @@
+![BoNeMEAL](https://i.imgur.com/RNl0McN.png)
+
 ## Welcome to the BoNeMEAL wiki!
 
 If you don't know what this project is about, check out our [official site](https://ftbastler.github.io/BoNeMEAL/).
