@@ -11,3 +11,4 @@ If you are really cool you can also google a bit about the error message. If it 
 
 ## Create a new issue
 If a similar issue does not exist, [submit a new issue](https://github.com/ftbastler/BoNeMEAL/issues/new) including all error messages, logs and additional information. Make sure to describe what you were expecting and what you got instead. And please, at least try to write correct/understandable English.
+It is also helpful to post the URL of where you tried to install/installed the app so the developers can have a look.
