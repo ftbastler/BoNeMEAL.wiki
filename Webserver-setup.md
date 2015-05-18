@@ -1,4 +1,4 @@
-This is only for advances users.
+This is only for advanced users.
 
 # Apache
 
