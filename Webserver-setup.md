@@ -1,3 +1,5 @@
+This is only for advances users.
+
 # Apache
 
 This project comes with a .htaccess file and there isn't any additional setup beyond setting up your virtual host to point to this directory.
