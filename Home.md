@@ -1,4 +1,4 @@
-![BoNeMEAL](https://i.imgur.com/F5YiUpC.png)
+[![BoNeMEAL](https://i.imgur.com/F5YiUpC.png)](https://i.imgur.com/F5YiUpC.png)
 
 ## Welcome to the BoNeMEAL wiki!
 
