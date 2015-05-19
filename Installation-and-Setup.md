@@ -12,7 +12,7 @@ BoNeMEAL is built upon Laravel for great performance and reliability. The Larave
 * Tokenizer PHP Extension
 * PHP JSON extension
 
-If your webserver is running Apache then `mod_rewrite` should be installed.
+If your webserver is running Apache then `mod_rewrite` should be installed. If you do not run Apache you will have to find out yourself how to manipulate URLs with your server software.
 Please make sure that the directory / sub-directory in which you are installing the application is empty.
 
 ## 1. Download
