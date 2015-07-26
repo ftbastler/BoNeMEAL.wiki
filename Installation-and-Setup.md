@@ -6,10 +6,11 @@ First of all, be sure you run the latest version of the Ban-Management plugin on
 BoNeMEAL is built upon Laravel for great performance and reliability. The Laravel framework has a few [server requirements](http://laravel.com/docs/5.0#server-requirements):
 
 * PHP >= 5.4
-* Mcrypt PHP Extension
-* OpenSSL PHP Extension
-* Mbstring PHP Extension
-* Tokenizer PHP Extension
+* Mcrypt PHP extension
+* OpenSSL PHP extension
+* Mbstring PHP extension
+* Tokenizer PHP extension
+* SQLite PHP extension
 * PHP JSON extension
 
 If your webserver is running Apache then `mod_rewrite` should be installed. If you do not run Apache you will have to find out yourself how to manipulate URLs with your server software.
