@@ -42,7 +42,7 @@ Check the `.htaccess` file and set the `RewriteBase` accordingly before you cont
 Be sure your `/application/storage` directory is readable and writeable.
 
 #### Install
-After you are done, navigate to `<base url>/install` (e.g. `http://cool-server.com/BoNeMEAL/install`) to start the install wizard and follow the instructions.
+After you are done, navigate to `<base url>/index.php/install` (e.g. `http://cool-server.com/BoNeMEAL/index.php/install`) to start the install wizard and follow the instructions.
 
 ## 3. Setup
 Login with the superuser account you have just created and go to `Configuration > Servers > Add Server`.
