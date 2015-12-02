@@ -10,3 +10,4 @@ Remember to change the "RewriteBase" in the `.htaccess` file if you need to. Als
 
 # Using Git
 Simply do a `git pull` and you are done.
+If your app does not work after that check you file permissions.
