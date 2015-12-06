@@ -20,6 +20,8 @@ Please make sure that the directory / sub-directory in which you are installing 
 ## 1. Download
 You can download the stable releases of BoNeMEAL for free here at [GitHub](https://github.com/ftbastler/BoNeMEAL/releases).
 
+You could also download the latest development version over [here](https://github.com/ftbastler/BoNeMEAL/archive/master.zip).
+
 ##### Developing and testing
 
 Alternatively you can download BoNeMEAL including all the latest changes [here](https://github.com/ftbastler/BoNeMEAL) by clicking on the "Download ZIP" button located in the right sidebar. You could also use Git to clone the repository on your server and keep it easily updated by using "git pull".
