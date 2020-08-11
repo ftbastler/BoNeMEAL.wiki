@@ -5,7 +5,7 @@ First of all, be sure you run the latest version of the Ban-Management plugin on
 
 BoNeMEAL is built upon Laravel for great performance and reliability. The Laravel framework has a few [server requirements](http://laravel.com/docs/5.1#installation):
 
-* PHP 5.5.9 - 7.3 (PHP 7.4 **IS NOT SUPPORTED** at this time)
+* PHP 7+ (PHP 7.4 **IS NOT SUPPORTED** at this time)
 * OpenSSL PHP Extension
 * PDO PHP Extension
     * Ensure you have both the `pdo_mysql` and `pdo_sqlite` extensions installed and enabled.
